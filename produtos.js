@@ -190,8 +190,7 @@ window.VAPOREX_CATALOGO = [
       "Menthol",
       "Grape ice",
       "Pineapple ice",
-      "Cherry watermelon",
-      "Watermelon ice"
+      "Cherry watermelon"
     ]
   },
   {
@@ -348,8 +347,7 @@ window.VAPOREX_CATALOGO = [
       "ABACAXI GELADO",
       "MANGA GELADA",
       "ICY MINT",
-      "MIAMI MINT",
-      "MARACUJÁ E GOIABA"
+      "MIAMI MINT"
     ]
   },
   {
@@ -389,11 +387,17 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "SPEARMINT ORIGINAL (LIDER DE VENDAS)",
-      "GRAPE MENTHOL (LINHA DIAMOND)",
-      "MELON MENTHOL (LINHA DIAMOND)",
-      "GRAPE BERRY  (LINHA FROST)",
-      "PASSION GUAVA  (LINHA FROST)",
-      "GRAPE APPLE  (LINHA FUSION)"
+      "GRAPE APPLE  (LINHA FUSION)",
+      "PEACH GUAVA(LINHA FROST)",
+      "CHICLETE DE UVA(LINHA BUBBA)",
+      "PASSION GUAVA(LINHA FROST)",
+      "GRAPE BERRY(LINHA FROST)",
+      "PURE MINT(LINHA FROST)",
+      "PASSION GRAPE(LINHA FUSION)",
+      "BLUE LEMON(LINHA FROST)",
+      "MELON BUBBLEGUM(LINHA BUBBA)",
+      "DOUBLE KIWI(LINHA JUST JUICE)",
+      "ORIGINAL BUBBLEGUM(LINHA BUBBA)"
     ]
   },
   {
@@ -413,7 +417,16 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "SPEARMINT ORIGINAL (LIDER DE VENDAS)"
+      "SPEARMINT ORIGINAL (LIDER DE VENDAS)",
+      "PEACH GUAVA(LINHA FROST)",
+      "BLUE LEMON(LINHA FROST)",
+      "PURE MINT(LINHA FROST)",
+      "DOUBLE KIWI(LINHA JUST JUICE)",
+      "GRAPE BERRY(LINHA FROST)",
+      "PASSION GUAVA(LINHA FROST)",
+      "CHICLETE DE UVA(LINHA BUBBA)",
+      "MANGO PINEAPPLE(LINHA FROST)",
+      "PASSION GRAPE ICE(LINHA FUSION)"
     ]
   }
 ];
