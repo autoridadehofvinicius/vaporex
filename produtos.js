@@ -125,12 +125,9 @@ window.VAPOREX_CATALOGO = [
     },
     "sabores": [
       "Strawberry Kiwi",
-      "Sakura Grape",
       "Grape Mix",
-      "Grape",
       "Strawberry Ice",
-      "Strawberry Watermelon",
-      "Watermelon ice"
+      "Strawberry Watermelon"
     ]
   },
   {
@@ -164,12 +161,10 @@ window.VAPOREX_CATALOGO = [
     },
     "sabores": [
       "Cherry + Grape",
-      "Framboesa + Uva",
       "Uva + Pessêgo",
       "Icy Mint + Uva c/ Pessêgo",
       "Melão Mentolado + Menthol",
-      "Blueberry + Morango",
-      "Abacaxi e coco"
+      "Blueberry + Morango"
     ]
   },
   {
@@ -187,10 +182,8 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "Menthol",
       "Grape ice",
-      "Pineapple ice",
-      "Cherry watermelon"
+      "Pineapple ice"
     ]
   },
   {
