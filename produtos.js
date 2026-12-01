@@ -87,7 +87,6 @@ window.VAPOREX_CATALOGO = [
       "ABACAXI,KIWI E PITAYA",
       "PESSÊGO E MANGA",
       "BANANA E AGUA DE COCO",
-      "ICY MINT",
       "MENTHOL",
       "BLUEBERRY, MORANGO E COCO",
       "ALOE GRAPE",
@@ -125,7 +124,6 @@ window.VAPOREX_CATALOGO = [
     },
     "sabores": [
       "Strawberry Kiwi",
-      "Grape Mix",
       "Strawberry Ice",
       "Strawberry Watermelon"
     ]
@@ -160,7 +158,6 @@ window.VAPOREX_CATALOGO = [
       "Recarga": null
     },
     "sabores": [
-      "Cherry + Grape",
       "Uva + Pessêgo",
       "Icy Mint + Uva c/ Pessêgo",
       "Melão Mentolado + Menthol",
