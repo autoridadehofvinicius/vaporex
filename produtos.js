@@ -85,7 +85,6 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "ABACAXI E MANGA",
       "ABACAXI,KIWI E PITAYA",
-      "PESSÊGO E MANGA",
       "BANANA E AGUA DE COCO",
       "MENTHOL",
       "BLUEBERRY, MORANGO E COCO",
@@ -286,7 +285,6 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "HALLS DE AMORA",
       "HALLS DE MENTA",
-      "HALLS DE CEREJA",
       "MARACUJÁ E MANGA",
       "TROPICAL ICE"
     ]
