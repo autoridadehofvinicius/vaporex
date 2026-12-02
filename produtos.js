@@ -284,8 +284,7 @@ window.VAPOREX_CATALOGO = [
       "MAÇA VERDE",
       "LOVE 66",
       "MIAMI MINT",
-      "MARACUJÁ GELADO",
-      "HALLS DE MENTA"
+      "MARACUJÁ GELADO"
     ]
   },
   {
