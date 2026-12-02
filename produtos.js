@@ -38,7 +38,7 @@ window.VAPOREX_CATALOGO = [
     "foto": "assets/produtos/ignite-v80.png",
     "puffs": "8000",
     "preco": 99.9,
-    "destaque": "QUERIDINHO",
+    "destaque": "MAIS VENDIDO",
     "seo_titulo": "IGNITE V80 em Umuarama: 8000 puffs | Vaporex",
     "seo_descricao": "IGNITE V80 com 8000 puffs e 1 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
     "subtitulo": "Pod descartável de 8.000 puffs",
@@ -49,7 +49,7 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "MARACUJÁ GELADO"
+      "Maracujá e Kiwi"
     ]
   },
   {
@@ -69,8 +69,8 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "MENTHOL",
-      "MORANGO GELADO"
+      "Menthol",
+      "Strawberry ice (Morango Gelado)"
     ]
   },
   {
@@ -103,13 +103,13 @@ window.VAPOREX_CATALOGO = [
       "Recarga": null
     },
     "sabores": [
-      "ABACAXI E MANGA",
-      "ABACAXI,KIWI E PITAYA",
-      "BANANA E AGUA DE COCO",
-      "MENTHOL",
-      "BLUEBERRY, MORANGO E COCO",
-      "ALOE GRAPE",
-      "MORANGO E BANANA"
+      "Abacaxi e Manga",
+      "Abacaxi, Kiwi e Pitaya",
+      "Banana e Agua de coco",
+      "Menthol",
+      "Blueberry, Morango e Coco",
+      "Aloe Grape (Uva gelada com pitadas de babosa)",
+      "Minty Melon (Melão Mentolado)"
     ]
   },
   {
@@ -122,7 +122,7 @@ window.VAPOREX_CATALOGO = [
     "seo_titulo": "Ignite V400 Ice em Umuarama: 40.000 puffs | Vaporex",
     "seo_descricao": "Ignite V400 Ice com 40.000 puffs, o pod que mais dura na Vaporex. 6 sabores, como Sakura Grape e Grape Mix. Entrega em Umuarama em até 1h.",
     "subtitulo": "Pod descartável de 40.000 puffs, o que mais dura na loja",
-    "resumo": "O pod que mais dura na loja, com mais que o dobro do V155. Para quem prefere comprar menos vezes, com três versões de uva no cardápio.",
+    "resumo": "O Ignite V400 Ice é um dispositivo híbrido que combina a praticidade de um pod descartável com funcionalidades típicas de um pod system recarregável, oferecendo autonomia elevada, personalização e experiência premium.\n",
     "pontos": [
       "40.000 puffs, a maior duração da loja",
       "Mais que o dobro do V155",
@@ -142,9 +142,9 @@ window.VAPOREX_CATALOGO = [
       "Recarga": null
     },
     "sabores": [
-      "Strawberry Kiwi",
-      "Strawberry Ice",
-      "Strawberry Watermelon"
+      "Strawberry Kiwi (Morango e Kiwi)",
+      "Strawberry Ice (Morango gelado)",
+      "Strawberry Watermelon (Morango e Melancia gelado)"
     ]
   },
   {
@@ -157,7 +157,7 @@ window.VAPOREX_CATALOGO = [
     "seo_titulo": "Ignite V400 Mix em Umuarama: 2 sabores em 1 pod | Vaporex",
     "seo_descricao": "Ignite V400 Mix: dois sabores no mesmo pod e 40.000 puffs. 7 combinações, como Cherry + Grape. Entrega em Umuarama em até 1h.",
     "subtitulo": "Pod descartável de 40.000 puffs com dois sabores",
-    "resumo": "Dois sabores no mesmo aparelho, para quem enjoa de um só. Mesma duração do V400 Ice, com 7 duplas já combinadas.",
+    "resumo": "Dois sabores no mesmo aparelho, para quem enjoa de um só.\n Mesma duração do V400 Ice.",
     "pontos": [
       "Dois sabores no mesmo pod",
       "40.000 puffs, a maior duração da loja",
@@ -198,8 +198,8 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "Grape ice",
-      "Pineapple ice"
+      "Uva gelada",
+      "Abacaxi gelado"
     ]
   },
   {
@@ -298,7 +298,7 @@ window.VAPOREX_CATALOGO = [
     "seo_titulo": "LIFE POD SK em Umuarama: 18000 puffs | Vaporex",
     "seo_descricao": "LIFE POD SK com 18000 puffs e 5 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
     "subtitulo": "Pod descartável de 18.000 puffs",
-    "resumo": "",
+    "resumo": "O Life Pod SK é um dispositivo de vaporização descartável que oferece até 18.000 puffs com uma tecnologia inovadora chamada Squonk.\n Este sistema permite que o usuário controle a quantidade de líquido que chega à bobina, evitando a oxidação do e-líquido e garantindo um sabor intenso até a última gota. \nO pod possui uma capacidade de 18ml de e-líquido e uma bateria recarregável de 500mAh com entrada USB Tipo-C, proporcionando uma experiência de vaping prática e eficiente. \nAlém disso, o Life Pod SK é conhecido por sua facilidade de uso, onde o líquido é movido manualmente para a bobina, evitando vazamentos e garantindo um vapor limpo e personalizado.",
     "pontos": [],
     "descricao": [],
     "ficha": {},
