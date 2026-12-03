@@ -69,7 +69,6 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "Menthol",
       "Strawberry ice (Morango Gelado)"
     ]
   },
@@ -143,7 +142,6 @@ window.VAPOREX_CATALOGO = [
     },
     "sabores": [
       "Strawberry Kiwi (Morango e Kiwi)",
-      "Strawberry Ice (Morango gelado)",
       "Strawberry Watermelon (Morango e Melancia gelado)"
     ]
   },
@@ -244,7 +242,6 @@ window.VAPOREX_CATALOGO = [
       "Chilclete de Cereja",
       "Cereja e Limão",
       "Uva Gelada",
-      "Uva verde",
       "Maracujá Gelado",
       "Maracujá e Manga",
       "Watermelon Ice",
