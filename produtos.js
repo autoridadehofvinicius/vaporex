@@ -179,8 +179,7 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "Uva + Pessêgo",
       "Icy Mint + Uva c/ Pessêgo",
-      "Melão Mentolado + Menthol",
-      "Blueberry + Morango"
+      "Melão Mentolado + Menthol"
     ]
   },
   {
