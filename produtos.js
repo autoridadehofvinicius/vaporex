@@ -299,7 +299,6 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "HALLS DE AMORA",
-      "HALLS DE MENTA",
       "MARACUJÁ E MANGA",
       "TROPICAL ICE"
     ]
@@ -322,7 +321,6 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "UVA GELADA",
-      "MARACUJÁ GELADO",
       "MENTHOL",
       "MELANCIA GELADA",
       "MORANGO E KIWI GELADO"
