@@ -112,40 +112,6 @@ window.VAPOREX_CATALOGO = [
     ]
   },
   {
-    "modelo": "Ignite V400 Ice",
-    "slug": "ignite-v400-ice",
-    "foto": "assets/produtos/ignite-v400-ice.png",
-    "puffs": "40.000",
-    "preco": 134.9,
-    "destaque": "Maior duração",
-    "seo_titulo": "Ignite V400 Ice em Umuarama: 40.000 puffs | Vaporex",
-    "seo_descricao": "Ignite V400 Ice com 40.000 puffs, o pod que mais dura na Vaporex. 6 sabores, como Sakura Grape e Grape Mix. Entrega em Umuarama em até 1h.",
-    "subtitulo": "Pod descartável de 40.000 puffs, o que mais dura na loja",
-    "resumo": "O Ignite V400 Ice é um dispositivo híbrido que combina a praticidade de um pod descartável com funcionalidades típicas de um pod system recarregável, oferecendo autonomia elevada, personalização e experiência premium.\n",
-    "pontos": [
-      "40.000 puffs, a maior duração da loja",
-      "Mais que o dobro do V155",
-      "Indicador de bateria e de líquido",
-      "Três versões de uva"
-    ],
-    "descricao": [
-      "O Ignite V400 Ice é o pod de maior duração da Vaporex: 40.000 puffs, mais que o dobro do V155. É para quem não quer ficar trocando de aparelho toda hora e prefere comprar menos vezes.",
-      "O indicador na lateral mostra quanto resta de bateria e de líquido. O acabamento claro, em tom gelo, deixa o aparelho fácil de achar na mochila ou no carro.",
-      "A linha tem 6 sabores, com três opções para quem gosta de uva: Grape, Grape Mix e Sakura Grape, uva com um toque floral de flor de cerejeira. Para quem prefere mentolado, tem Mint e Menthol."
-    ],
-    "ficha": {
-      "Visor": "Indicador lateral",
-      "Acabamento": "Claro, tom gelo",
-      "Bateria": null,
-      "Nicotina": null,
-      "Recarga": null
-    },
-    "sabores": [
-      "Strawberry Kiwi (Morango e Kiwi)",
-      "Strawberry Watermelon (Morango e Melancia gelado)"
-    ]
-  },
-  {
     "modelo": "Ignite V400 Mix",
     "slug": "ignite-v400-mix",
     "foto": "assets/produtos/ignite-v400-mix.png",
