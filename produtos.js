@@ -105,7 +105,6 @@ window.VAPOREX_CATALOGO = [
       "Abacaxi e Manga",
       "Abacaxi, Kiwi e Pitaya",
       "Banana e Agua de coco",
-      "Menthol",
       "Blueberry, Morango e Coco",
       "Aloe Grape (Uva gelada com pitadas de babosa)",
       "Minty Melon (Melão Mentolado)"
@@ -215,7 +214,8 @@ window.VAPOREX_CATALOGO = [
       "Banoffe",
       "Miami Mint",
       "Chiclete de menta",
-      "Halls de Amora"
+      "Halls de Amora",
+      "Uva Verde"
     ]
   },
   {
