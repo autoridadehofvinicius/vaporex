@@ -79,21 +79,21 @@ window.VAPOREX_CATALOGO = [
     "foto": "assets/produtos/ignite-v155.png",
     "puffs": "15500",
     "preco": 99.9,
-    "destaque": "",
+    "destaque": "LIDER DE VENDAS",
     "seo_titulo": "IGNITE V155 em Umuarama: 15500 puffs | Vaporex",
     "seo_descricao": "IGNITE V155 com 15500 puffs e 6 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
     "subtitulo": "Pod descartável de 15.500 puffs",
-    "resumo": "",
+    "resumo": "O Pod Descartável Ignite V155 Ultra Slim 15.500 Puffs 5% combina alta capacidade, formato fino e recursos que permitem escolher diferentes formas de utilização. O dispositivo oferece capacidade estimada de até 15.500 puffs, concentração de 5% de nicotina, bateria recarregável de 700mAh e dois modos de funcionamento: Boost e Eco.\n\nO Ignite V155 Ultra Slim também possui carregamento Tipo-C, sistema pré-preenchido e resistência integrada, dispensando procedimentos como abastecimento manual ou substituição de coil durante sua utilização.",
     "pontos": [],
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "Menthol",
-      "Icy mint",
-      "Grape Ice",
-      "Pineapple Ice",
       "Kiwi, Maracujá e Goiaba",
-      "Morango e Kiwi"
+      "Morango e Kiwi",
+      "Menthol (menta refrescante)",
+      "Icy Mint ( Menta + Hortelã)",
+      "Grape ice (Uva Gelada)",
+      "Pineapple ice (Abacaxi Gelado)"
     ]
   },
   {
@@ -102,11 +102,11 @@ window.VAPOREX_CATALOGO = [
     "foto": "assets/produtos/ignite-v250.png",
     "puffs": "25000",
     "preco": 119.9,
-    "destaque": "",
+    "destaque": "LIDER DE VENDAS",
     "seo_titulo": "IGNITE V250 em Umuarama: 25000 puffs | Vaporex",
     "seo_descricao": "IGNITE V250 com 25000 puffs e 3 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
     "subtitulo": "Pod descartável de 25.000 puffs",
-    "resumo": "",
+    "resumo": "O IGNITE V250 é um pod descartável que oferece até 25.000 puffs de autonomia, proporcionando uma experiência de vaporização intensa e saborosa.",
     "pontos": [],
     "descricao": [],
     "ficha": {},
@@ -197,11 +197,11 @@ window.VAPOREX_CATALOGO = [
     "foto": "assets/produtos/ignite-v500.png",
     "puffs": "50000",
     "preco": 149.9,
-    "destaque": "",
+    "destaque": "LANÇAMENTO",
     "seo_titulo": "IGNITE V500 em Umuarama: 50000 puffs | Vaporex",
     "seo_descricao": "IGNITE V500 com 50000 puffs e 6 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
     "subtitulo": "Pod descartável de 50.000 puffs",
-    "resumo": "",
+    "resumo": "O Ignite V500 com coil mesh e uma bateria que recarrega por USB-C. A tela digital mostra a bateria e o nível de juice; o disparo é automático pela tragada, e o fluxo de ar é ajustável.",
     "pontos": [],
     "descricao": [],
     "ficha": {},
@@ -335,7 +335,12 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "HALLS DE AMORA",
       "MARACUJÁ E MANGA",
-      "TROPICAL ICE"
+      "TROPICAL ICE",
+      "CHICLETE DE MELANCIA",
+      "CHICLETE DE MORANGO",
+      "MANGA E MELÃO",
+      "MARACUJÁ GELADO",
+      "HALLS DE CEREJA"
     ]
   },
   {
@@ -358,7 +363,8 @@ window.VAPOREX_CATALOGO = [
       "UVA GELADA",
       "MENTHOL",
       "MELANCIA GELADA",
-      "MORANGO E KIWI GELADO"
+      "MORANGO E KIWI GELADO",
+      "MARACUJÁ"
     ]
   },
   {
