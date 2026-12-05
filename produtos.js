@@ -69,7 +69,51 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "Strawberry ice (Morango Gelado)"
+      "Strawberry ice (Morango Gelado)",
+      "Menthol"
+    ]
+  },
+  {
+    "modelo": "IGNITE V155",
+    "slug": "ignite-v155",
+    "foto": "assets/produtos/ignite-v155.png",
+    "puffs": "15500",
+    "preco": 99.9,
+    "destaque": "",
+    "seo_titulo": "IGNITE V155 em Umuarama: 15500 puffs | Vaporex",
+    "seo_descricao": "IGNITE V155 com 15500 puffs e 6 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
+    "subtitulo": "Pod descartável de 15.500 puffs",
+    "resumo": "",
+    "pontos": [],
+    "descricao": [],
+    "ficha": {},
+    "sabores": [
+      "Menthol",
+      "Icy mint",
+      "Grape Ice",
+      "Pineapple Ice",
+      "Kiwi, Maracujá e Goiaba",
+      "Morango e Kiwi"
+    ]
+  },
+  {
+    "modelo": "IGNITE V250",
+    "slug": "ignite-v250",
+    "foto": "assets/produtos/ignite-v250.png",
+    "puffs": "25000",
+    "preco": 119.9,
+    "destaque": "",
+    "seo_titulo": "IGNITE V250 em Umuarama: 25000 puffs | Vaporex",
+    "seo_descricao": "IGNITE V250 com 25000 puffs e 3 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
+    "subtitulo": "Pod descartável de 25.000 puffs",
+    "resumo": "",
+    "pontos": [],
+    "descricao": [],
+    "ficha": {},
+    "sabores": [
+      "GRAPE ICE",
+      "MENTHOL",
+      "ICY MINT"
     ]
   },
   {
@@ -107,7 +151,9 @@ window.VAPOREX_CATALOGO = [
       "Banana e Agua de coco",
       "Blueberry, Morango e Coco",
       "Aloe Grape (Uva gelada com pitadas de babosa)",
-      "Minty Melon (Melão Mentolado)"
+      "Minty Melon (Melão Mentolado)",
+      "Pessêgo e Manga",
+      "Banana Gelada"
     ]
   },
   {
