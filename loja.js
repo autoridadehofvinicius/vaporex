@@ -203,11 +203,25 @@ function total(){
   return CARRINHO.reduce(function(s,x){ return s + x.preco * x.qtd; }, 0)
     + (CARRINHO.length ? Number(LOJA.taxa_entrega || 0) : 0);
 }
-/* Acrescimo do cartao de CREDITO: 4% da taxa da maquininha (pedido do dono, 11/11/2026).
-   Debito, Pix e dinheiro nao tem acrescimo. */
-var ACRESCIMO_CREDITO = 0.04;
-var CREDITO = 'Cartão de crédito';
-function acrescimo(){ return Math.round(total() * ACRESCIMO_CREDITO * 100) / 100; }
+/* Acrescimo do cartao (taxa da maquininha): credito 4% (pedido do dono, 11/11/2026),
+   debito 2% (08/12/2026). Pix e dinheiro nao tem acrescimo. */
+var CREDITO = 'Cartão de crédito', DEBITO = 'Cartão de débito';
+var TAXAS_CARTAO = {};
+TAXAS_CARTAO[CREDITO] = { pct: 0.04, nome: 'crédito' };
+TAXAS_CARTAO[DEBITO]  = { pct: 0.02, nome: 'débito' };
+function taxaCartao(forma){ return TAXAS_CARTAO[forma] || null; }
+function pctTxt(t){ return Math.round(t.pct * 100) + '%'; }
+function acrescimo(forma){
+  var t = taxaCartao(forma); return t ? Math.round(total() * t.pct * 100) / 100 : 0;
+}
+function avisoCartao(forma){
+  var t = taxaCartao(forma); if (!t) return '';
+  return '<b>No cartão de ' + t.nome + ' o valor tem acréscimo de ' + pctTxt(t) + '</b>, que é a taxa da maquininha.' +
+    '<div class="contas"><span>Pedido</span><span>' + moeda(total()) + '</span>' +
+    '<span>Acréscimo de ' + pctTxt(t) + '</span><span>+ ' + moeda(acrescimo(forma)) + '</span>' +
+    '<span class="t">Total no ' + t.nome + '</span><span class="t">' + moeda(total() + acrescimo(forma)) + '</span></div>' +
+    'No Pix ou dinheiro não tem acréscimo.';
+}
 function pecas(){ return CARRINHO.reduce(function(s,x){ return s + x.qtd; }, 0); }
 function atualizaCartoes(){
   (CAT || []).forEach(function(m, i){
@@ -306,14 +320,9 @@ function verDados(){
       campo('referencia','Ponto de referência (opcional)','text','Perto de quê?','') +
       '<div class="campo"><label for="pagamento">Forma de pagamento</label>' +
         '<select id="pagamento"><option>Pix na entrega</option>' +
-        '<option>Dinheiro</option><option>Cartão de débito</option>' +
+        '<option>Dinheiro</option><option>' + DEBITO + '</option>' +
         '<option>' + CREDITO + '</option></select></div>' +
-      '<div class="aviso-credito" id="cx-credito" hidden role="status">' +
-        '<b>No cartão de crédito o valor tem acréscimo de 4%</b>, que é a taxa da maquininha.' +
-        '<div class="contas"><span>Pedido</span><span>' + moeda(total()) + '</span>' +
-        '<span>Acréscimo de 4%</span><span>+ ' + moeda(acrescimo()) + '</span>' +
-        '<span class="t">Total no crédito</span><span class="t">' + moeda(total() + acrescimo()) + '</span></div>' +
-        'No Pix, dinheiro ou débito não tem acréscimo.</div>' +
+      '<div class="aviso-credito" id="cx-credito" hidden role="status"></div>' +
       '<div class="campo" id="cx-troco" hidden><label for="troco">Troco para quanto?</label>' +
         '<input id="troco" type="text" inputmode="decimal" placeholder="Ex.: 100"></div>' +
       '<div class="campo"><label for="obs">Observação (opcional)</label>' +
@@ -324,7 +333,8 @@ function verDados(){
     '</form>';
   $('pagamento').onchange = function(){
     $('cx-troco').hidden = this.value !== 'Dinheiro';
-    $('cx-credito').hidden = this.value !== CREDITO;
+    var cx = $('cx-credito'), t = taxaCartao(this.value);
+    cx.innerHTML = avisoCartao(this.value); cx.hidden = !t;
   };
   $('form-pedido').onsubmit = enviar;
   mostraFolha();
@@ -362,10 +372,11 @@ function enviar(ev){
   });
   if (Number(LOJA.taxa_entrega) > 0) L.push('Taxa de entrega: ' + moeda(LOJA.taxa_entrega));
   L.push('');
-  if ($('pagamento').value === CREDITO){
+  var fp = $('pagamento').value, tx = taxaCartao(fp);
+  if (tx){
     L.push('Subtotal: ' + moeda(total()));
-    L.push('Acréscimo cartão de crédito (4%): ' + moeda(acrescimo()));
-    L.push('*TOTAL NO CRÉDITO: ' + moeda(total() + acrescimo()) + '*');
+    L.push('Acréscimo cartão de ' + tx.nome + ' (' + pctTxt(tx) + '): ' + moeda(acrescimo(fp)));
+    L.push('*TOTAL NO ' + tx.nome.toUpperCase() + ': ' + moeda(total() + acrescimo(fp)) + '*');
   } else {
     L.push('*TOTAL: ' + moeda(total()) + '*');
   }
