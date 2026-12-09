@@ -33,26 +33,6 @@
 
 window.VAPOREX_CATALOGO = [
   {
-    "modelo": "IGNITE V80",
-    "slug": "ignite-v80",
-    "foto": "assets/produtos/ignite-v80.png",
-    "puffs": "8000",
-    "preco": 100,
-    "destaque": "MAIS VENDIDO",
-    "seo_titulo": "IGNITE V80 em Umuarama: 8000 puffs | Vaporex",
-    "seo_descricao": "IGNITE V80 com 8000 puffs e 1 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
-    "subtitulo": "Pod descartável de 8.000 puffs",
-    "resumo": "O Ignite V80 é um dispositivo de vaporização descartável que oferece até 8.000 puffs, proporcionando uma experiência de vaporização intensa e prática.\n\nDesign: O V80 possui um design moderno e compacto, ideal para uso em movimento. \n\nBateria: Equipado com uma bateria interna de 550mAh, que não requer recarga, o dispositivo é fácil de usar.",
-    "pontos": [],
-    "descricao": [
-      "O Ignite V80 é um dispositivo de vaporização descartável que oferece até 8.000 puffs, proporcionando uma experiência de vaporização intensa e prática.\n\nDesign: O V80 possui um design moderno e compacto, ideal para uso em movimento. \n\nBateria: Equipado com uma bateria interna de 550mAh, que não requer recarga, o dispositivo é fácil de usar."
-    ],
-    "ficha": {},
-    "sabores": [
-      "Maracujá e Kiwi"
-    ]
-  },
-  {
     "modelo": "IGNITE FROZEN",
     "slug": "ignite-frozen",
     "foto": "assets/produtos/ignite-frozen.png",
