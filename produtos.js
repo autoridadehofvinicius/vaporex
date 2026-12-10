@@ -282,7 +282,6 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "CHICLETE DE MARACUJÁ",
       "MELANCIA E LIMÃO",
-      "CHICLETE DE MENTA",
       "UVA VERDE",
       "MANGA E MELÃO",
       "CHICLETE DE MELÃO",
@@ -313,7 +312,6 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "HALLS DE AMORA",
       "MARACUJÁ E MANGA",
-      "TROPICAL ICE",
       "CHICLETE DE MELANCIA",
       "CHICLETE DE MORANGO",
       "MANGA E MELÃO",
