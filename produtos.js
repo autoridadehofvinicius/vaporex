@@ -291,8 +291,7 @@ window.VAPOREX_CATALOGO = [
       "CHICLETE DE BLUEBERRY",
       "MAÇA VERDE",
       "LOVE 66",
-      "MIAMI MINT",
-      "MARACUJÁ GELADO"
+      "MIAMI MINT"
     ]
   },
   {
