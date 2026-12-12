@@ -33,6 +33,32 @@
 
 window.VAPOREX_CATALOGO = [
   {
+    "modelo": "IGNITE V80",
+    "slug": "ignite-v80",
+    "foto": "assets/produtos/ignite-v80.png",
+    "puffs": "8000",
+    "preco": 105,
+    "destaque": "ÚNICO",
+    "seo_titulo": "IGNITE V80 em Umuarama: 8000 puffs | Vaporex",
+    "seo_descricao": "IGNITE V80 com 8000 puffs e 7 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
+    "subtitulo": "Pod descartável de 8.000 puffs",
+    "resumo": "O Ignite V80 é um dispositivo de vaporização inovador, criado para quem busca uma experiência prática, intensa e sem complicações. Lançado por uma marca americana em 2017, o produto reflete a paixão por tecnologia e inovação aplicada ao universo dos vapes.\n\nDesenvolvido para oferecer uma vaporização sem preocupações com recargas, o V80 apresenta uma variedade de sabores que agradam todos os gostos, proporcionando uma experiência personalizada.",
+    "pontos": [],
+    "descricao": [
+      "O Ignite V80 é um dispositivo de vaporização inovador, criado para quem busca uma experiência prática, intensa e sem complicações. Lançado por uma marca americana em 2017, o produto reflete a paixão por tecnologia e inovação aplicada ao universo dos vapes.\n\nDesenvolvido para oferecer uma vaporização sem preocupações com recargas, o V80 apresenta uma variedade de sabores que agradam todos os gostos, proporcionando uma experiência personalizada."
+    ],
+    "ficha": {},
+    "sabores": [
+      "Menthol",
+      "Icy mint",
+      "Uva gelada",
+      "Morango gelado",
+      "Melancia gelada",
+      "Maça Verde",
+      "Banana gelada"
+    ]
+  },
+  {
     "modelo": "IGNITE FROZEN",
     "slug": "ignite-frozen",
     "foto": "assets/produtos/ignite-frozen.png",
@@ -338,8 +364,7 @@ window.VAPOREX_CATALOGO = [
       "UVA GELADA",
       "MENTHOL",
       "MELANCIA GELADA",
-      "MORANGO E KIWI GELADO",
-      "MARACUJÁ"
+      "MORANGO E KIWI GELADO"
     ]
   },
   {
