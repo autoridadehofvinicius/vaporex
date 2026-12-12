@@ -37,7 +37,7 @@ window.VAPOREX_CATALOGO = [
     "slug": "ignite-v80",
     "foto": "assets/produtos/ignite-v80.png",
     "puffs": "8000",
-    "preco": 105,
+    "preco": 100,
     "destaque": "ÚNICO",
     "seo_titulo": "IGNITE V80 em Umuarama: 8000 puffs | Vaporex",
     "seo_descricao": "IGNITE V80 com 8000 puffs e 7 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
