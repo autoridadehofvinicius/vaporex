@@ -155,7 +155,6 @@ window.VAPOREX_CATALOGO = [
       "Abacaxi e Manga",
       "Abacaxi, Kiwi e Pitaya",
       "Banana e Agua de coco",
-      "Blueberry, Morango e Coco",
       "Aloe Grape (Uva gelada com pitadas de babosa)",
       "Pessêgo e Manga",
       "Banana Gelada"
