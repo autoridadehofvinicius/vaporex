@@ -273,7 +273,6 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "Morango e cocô",
-      "Chiclete de Uva",
       "Chiclete de Morango",
       "Pêseego e Manga",
       "Love 66",
