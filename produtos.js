@@ -190,7 +190,6 @@ window.VAPOREX_CATALOGO = [
       "Recarga": null
     },
     "sabores": [
-      "Uva + Pessêgo",
       "Icy Mint + Uva c/ Pessêgo",
       "Melão Mentolado + Menthol"
     ]
@@ -305,8 +304,6 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "CHICLETE DE MARACUJÁ",
-      "MELANCIA E LIMÃO",
-      "UVA VERDE",
       "MANGA E MELÃO",
       "CHICLETE DE MELÃO",
       "CHICLETE DE MANGA",
@@ -314,8 +311,7 @@ window.VAPOREX_CATALOGO = [
       "MORANGO E KIWI",
       "CHICLETE DE BLUEBERRY",
       "MAÇA VERDE",
-      "LOVE 66",
-      "MIAMI MINT"
+      "LOVE 66"
     ]
   },
   {
