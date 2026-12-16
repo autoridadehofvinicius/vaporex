@@ -335,7 +335,7 @@ window.VAPOREX_CATALOGO = [
       "CHICLETE DE MORANGO",
       "MANGA E MELÃO",
       "MARACUJÁ GELADO",
-      "HALLS DE CEREJA"
+      "HALLS DE BLUEBERRY"
     ]
   },
   {
@@ -356,7 +356,6 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "UVA GELADA",
-      "MENTHOL",
       "MELANCIA GELADA",
       "MORANGO E KIWI GELADO"
     ]
