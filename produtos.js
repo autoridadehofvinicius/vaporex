@@ -231,7 +231,6 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "Uva gelada",
       "Abacaxi gelado"
     ]
   },
