@@ -216,24 +216,6 @@ window.VAPOREX_CATALOGO = [
     ]
   },
   {
-    "modelo": "NIK BAR",
-    "slug": "nik-bar",
-    "foto": "assets/produtos/nik-bar.png",
-    "puffs": "10000",
-    "preco": 75,
-    "destaque": "Custo benefício",
-    "seo_titulo": "NIK BAR em Umuarama: 10000 puffs | Vaporex",
-    "seo_descricao": "NIK BAR com 10000 puffs e 4 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
-    "subtitulo": "Pod descartável de 10000 puffs",
-    "resumo": "💨 Sabor e praticidade para o seu dia a dia.",
-    "pontos": [],
-    "descricao": [],
-    "ficha": {},
-    "sabores": [
-      "Abacaxi gelado"
-    ]
-  },
-  {
     "modelo": "BATERIA LIFE POD 3 COM ADAPTADOR",
     "slug": "bateria-life-pod-3-com-adaptador",
     "foto": "assets/produtos/bateria-life-pod-3-com-adaptador.png",
