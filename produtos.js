@@ -75,7 +75,6 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "Strawberry ice (Morango Gelado)",
       "Menthol"
     ]
   },
@@ -311,7 +310,8 @@ window.VAPOREX_CATALOGO = [
       "MORANGO E KIWI",
       "CHICLETE DE BLUEBERRY",
       "MAÇA VERDE",
-      "LOVE 66"
+      "LOVE 66",
+      "MARACUJÁ GELADO"
     ]
   },
   {
