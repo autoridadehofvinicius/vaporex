@@ -336,8 +336,7 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "UVA GELADA",
-      "MELANCIA GELADA",
-      "MORANGO E KIWI GELADO"
+      "MELANCIA GELADA"
     ]
   },
   {
