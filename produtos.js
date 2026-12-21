@@ -309,8 +309,6 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "HALLS DE AMORA",
-      "MARACUJÁ E MANGA",
       "CHICLETE DE MELANCIA",
       "CHICLETE DE MORANGO",
       "MANGA E MELÃO",
