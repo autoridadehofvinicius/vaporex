@@ -59,26 +59,6 @@ window.VAPOREX_CATALOGO = [
     ]
   },
   {
-    "modelo": "IGNITE FROZEN",
-    "slug": "ignite-frozen",
-    "foto": "assets/produtos/ignite-frozen.png",
-    "puffs": "20000",
-    "preco": 105,
-    "destaque": "PROMOÇÃO MENSAL",
-    "seo_titulo": "IGNITE FROZEN em Umuarama: 20000 puffs | Vaporex",
-    "seo_descricao": "IGNITE FROZEN com 20000 puffs e 2 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
-    "subtitulo": "Pod descartável de 20.000 puffs",
-    "resumo": "O Ignite V Frozen Icy (também identificado como Ignite V200 Frozen) é um pod descartável recarregável da linha gelada da Ignite, com capacidade anunciada de até 20.000 puffs e foco em refrescância contínua.",
-    "pontos": [],
-    "descricao": [
-      "O Ignite V Frozen Icy (também identificado como Ignite V200 Frozen) é um pod descartável recarregável da linha gelada da Ignite, com capacidade anunciada de até 20.000 puffs e foco em refrescância contínua."
-    ],
-    "ficha": {},
-    "sabores": [
-      "Menthol"
-    ]
-  },
-  {
     "modelo": "IGNITE V155",
     "slug": "ignite-v155",
     "foto": "assets/produtos/ignite-v155.png",
@@ -99,6 +79,52 @@ window.VAPOREX_CATALOGO = [
       "Icy Mint ( Menta + Hortelã)",
       "Grape ice (Uva Gelada)",
       "Pineapple ice (Abacaxi Gelado)"
+    ]
+  },
+  {
+    "modelo": "IGNITE FROZEN",
+    "slug": "ignite-frozen",
+    "foto": "assets/produtos/ignite-frozen.png",
+    "puffs": "20000",
+    "preco": 105,
+    "destaque": "PROMOÇÃO MENSAL",
+    "seo_titulo": "IGNITE FROZEN em Umuarama: 20000 puffs | Vaporex",
+    "seo_descricao": "IGNITE FROZEN com 20000 puffs e 2 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
+    "subtitulo": "Pod descartável de 20.000 puffs",
+    "resumo": "O Ignite V Frozen Icy (também identificado como Ignite V200 Frozen) é um pod descartável recarregável da linha gelada da Ignite, com capacidade anunciada de até 20.000 puffs e foco em refrescância contínua.",
+    "pontos": [],
+    "descricao": [
+      "O Ignite V Frozen Icy (também identificado como Ignite V200 Frozen) é um pod descartável recarregável da linha gelada da Ignite, com capacidade anunciada de até 20.000 puffs e foco em refrescância contínua."
+    ],
+    "ficha": {},
+    "sabores": [
+      "Menthol",
+      "Icy Mint",
+      "Grape Ice",
+      "Melancia Ice"
+    ]
+  },
+  {
+    "modelo": "IGNITE PRISM",
+    "slug": "ignite-prism",
+    "foto": "assets/produtos/ignite-prism.png",
+    "puffs": "21000",
+    "preco": 120,
+    "destaque": "LANÇAMENTO",
+    "seo_titulo": "IGNITE PRISM em Umuarama: 21000 puffs | Vaporex",
+    "seo_descricao": "IGNITE PRISM com 21000 puffs e 4 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
+    "subtitulo": "Pod descartável de 21.000 puffs",
+    "resumo": "O IGNITE PRISM 21K é um pod descartável recarregável da linha Boost Series, com autonomia anunciada de até 21.000 puffs. Os modos Boost e Eco, junto ao controle de fluxo de ar, oferecem diferentes opções de ajuste durante o uso.",
+    "pontos": [],
+    "descricao": [
+      "O IGNITE PRISM 21K é um pod descartável recarregável da linha Boost Series, com autonomia anunciada de até 21.000 puffs. Os modos Boost e Eco, junto ao controle de fluxo de ar, oferecem diferentes opções de ajuste durante o uso."
+    ],
+    "ficha": {},
+    "sabores": [
+      "Grape Ice (Uva Gelada)",
+      "Pineapple Ice (Abacaxi Gelado)",
+      "Menthol (Menta Refrescante)",
+      "Icy Mint (Menta e Hortelã)"
     ]
   },
   {
@@ -333,7 +359,9 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "MELANCIA GELADA"
+      "MELANCIA GELADA",
+      "BLUEBERRY E MIRTILO",
+      "CEREJA GELADA"
     ]
   },
   {
