@@ -86,7 +86,7 @@ window.VAPOREX_CATALOGO = [
     "slug": "ignite-frozen",
     "foto": "assets/produtos/ignite-frozen.png",
     "puffs": "20000",
-    "preco": 105,
+    "preco": 110,
     "destaque": "PROMOÇÃO MENSAL",
     "seo_titulo": "IGNITE FROZEN em Umuarama: 20000 puffs | Vaporex",
     "seo_descricao": "IGNITE FROZEN com 20000 puffs e 2 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
