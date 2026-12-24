@@ -73,7 +73,6 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "Kiwi, Maracujá e Goiaba",
       "Morango e Kiwi",
       "Menthol (menta refrescante)",
       "Icy Mint ( Menta + Hortelã)",
@@ -382,7 +381,6 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "MELANCIA GELADA",
       "BLUEBERRY E MIRTILO",
       "CEREJA GELADA"
     ]
@@ -402,7 +400,6 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "MORANGO E KIWI",
       "MORANGO E MELANCIA",
       "MELANCIA",
       "CHICLETE DE UVA",
@@ -477,7 +474,7 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "SPEARMINT ORIGINAL (LIDER DE VENDAS)"
+      "Pessêgo e goiaba (Linha Frost)"
     ]
   }
 ];
