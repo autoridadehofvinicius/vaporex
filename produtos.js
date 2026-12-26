@@ -49,13 +49,11 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "Menthol",
       "Icy mint",
       "Uva gelada",
       "Morango gelado",
       "Melancia gelada",
-      "Maça Verde",
-      "Banana gelada"
+      "Maça Verde"
     ]
   },
   {
@@ -74,7 +72,6 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "Morango e Kiwi",
-      "Menthol (menta refrescante)",
       "Icy Mint ( Menta + Hortelã)",
       "Grape ice (Uva Gelada)",
       "Pineapple ice (Abacaxi Gelado)"
@@ -360,7 +357,6 @@ window.VAPOREX_CATALOGO = [
       "CHICLETE DE MELANCIA",
       "CHICLETE DE MORANGO",
       "MANGA E MELÃO",
-      "MARACUJÁ GELADO",
       "HALLS DE BLUEBERRY"
     ]
   },
