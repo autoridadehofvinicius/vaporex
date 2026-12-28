@@ -71,10 +71,10 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "Morango e Kiwi",
       "Icy Mint ( Menta + Hortelã)",
       "Grape ice (Uva Gelada)",
-      "Pineapple ice (Abacaxi Gelado)"
+      "Pineapple ice (Abacaxi Gelado)",
+      "Kiwi e Maracujá"
     ]
   },
   {
@@ -138,7 +138,6 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "GRAPE ICE",
       "MENTHOL",
       "ICY MINT"
     ]
@@ -176,7 +175,6 @@ window.VAPOREX_CATALOGO = [
       "Abacaxi e Manga",
       "Abacaxi, Kiwi e Pitaya",
       "Banana e Agua de coco",
-      "Aloe Grape (Uva gelada com pitadas de babosa)",
       "Pessêgo e Manga"
     ]
   },
@@ -334,9 +332,7 @@ window.VAPOREX_CATALOGO = [
       "MANGA GELADA",
       "MORANGO E KIWI",
       "CHICLETE DE BLUEBERRY",
-      "MAÇA VERDE",
-      "LOVE 66",
-      "MARACUJÁ GELADO"
+      "MAÇA VERDE"
     ]
   },
   {
@@ -356,8 +352,7 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "CHICLETE DE MELANCIA",
       "CHICLETE DE MORANGO",
-      "MANGA E MELÃO",
-      "HALLS DE BLUEBERRY"
+      "MANGA E MELÃO"
     ]
   },
   {
@@ -441,7 +436,6 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "SPEARMINT ORIGINAL (LIDER DE VENDAS)",
       "GRAPE APPLE  (LINHA FUSION)",
       "PEACH GUAVA(LINHA FROST)",
       "CHICLETE DE UVA(LINHA BUBBA)",
