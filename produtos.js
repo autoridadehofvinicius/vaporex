@@ -171,9 +171,9 @@ window.VAPOREX_CATALOGO = [
     },
     "sabores": [
       "Abacaxi e Manga",
-      "Abacaxi, Kiwi e Pitaya",
       "Banana e Agua de coco",
-      "Pessêgo e Manga"
+      "Pessêgo e Manga",
+      "Morango e Banana"
     ]
   },
   {
