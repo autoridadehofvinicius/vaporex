@@ -332,7 +332,8 @@ window.VAPOREX_CATALOGO = [
       "MANGA GELADA",
       "MORANGO E KIWI",
       "CHICLETE DE BLUEBERRY",
-      "MAÇA VERDE"
+      "MAÇA VERDE",
+      "CHICLETE DE UVA"
     ]
   },
   {
