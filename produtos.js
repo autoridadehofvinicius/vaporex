@@ -49,7 +49,6 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "Icy mint",
       "Uva gelada",
       "Morango gelado",
       "Melancia gelada",
@@ -73,8 +72,7 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "Icy Mint ( Menta + Hortelã)",
       "Grape ice (Uva Gelada)",
-      "Pineapple ice (Abacaxi Gelado)",
-      "Kiwi e Maracujá"
+      "Pineapple ice (Abacaxi Gelado)"
     ]
   },
   {
