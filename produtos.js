@@ -71,8 +71,7 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "Icy Mint ( Menta + Hortelã)",
-      "Grape ice (Uva Gelada)",
-      "Pineapple ice (Abacaxi Gelado)"
+      "Grape ice (Uva Gelada)"
     ]
   },
   {
@@ -250,7 +249,6 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "COOL MENTHOL",
       "GRAPE ICE",
-      "PINEAPPLE ICE",
       "PESSÊGO E UVA",
       "MELANCIA E KIWI",
       "MORANGO E KIWI"
@@ -371,8 +369,7 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "BLUEBERRY E MIRTILO",
-      "CEREJA GELADA"
+      "BLUEBERRY E MIRTILO"
     ]
   },
   {
@@ -444,26 +441,6 @@ window.VAPOREX_CATALOGO = [
       "MELON BUBBLEGUM(LINHA BUBBA)",
       "DOUBLE KIWI(LINHA JUST JUICE)",
       "ORIGINAL BUBBLEGUM(LINHA BUBBA)"
-    ]
-  },
-  {
-    "modelo": "BLVK 50MG",
-    "slug": "blvk-50mg",
-    "foto": "assets/produtos/blvk-50mg.png",
-    "puffs": "0",
-    "preco": 100,
-    "destaque": "GRANDE VARIEDADE",
-    "seo_titulo": "Essência BLVK Nic Salt 50mg em Umuarama | Vaporex",
-    "seo_descricao": "Essência BLVK Nic Salt 50mg em vários sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
-    "subtitulo": "Essência Nic Salt 50mg",
-    "resumo": "Conheça as essências BLVK, com diferentes opções de aromas e sabores para quem busca variedade e qualidade.",
-    "pontos": [],
-    "descricao": [
-      "Conheça as essências BLVK, com diferentes opções de aromas e sabores para quem busca variedade e qualidade."
-    ],
-    "ficha": {},
-    "sabores": [
-      "Pessêgo e goiaba (Linha Frost)"
     ]
   }
 ];
