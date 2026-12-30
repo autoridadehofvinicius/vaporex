@@ -255,26 +255,6 @@ window.VAPOREX_CATALOGO = [
     ]
   },
   {
-    "modelo": "BATERIA LIFE POD 3 COM ADAPTADOR",
-    "slug": "bateria-life-pod-3-com-adaptador",
-    "foto": "assets/produtos/bateria-life-pod-3-com-adaptador.png",
-    "puffs": "0",
-    "preco": 74.9,
-    "destaque": "BATERIA LIFE POD",
-    "seo_titulo": "BATERIA LIFE POD 3 COM ADAPTADOR em Umuarama: 0 puffs | Vaporex",
-    "seo_descricao": "BATERIA LIFE POD 3 COM ADAPTADOR com 0 puffs e 1 sabores. Entrega em Umuarama até 1h e pagamento na entrega.",
-    "subtitulo": "Bateria recarregável para o Life Pod 3",
-    "resumo": "• Capacidade de Bateria: 1400 mAh (com carregamento rápido via USB-C).\n• Visor / Indicador: Possui visor colorido ou tela indicadora de nível de bateria.",
-    "pontos": [],
-    "descricao": [
-      "• Capacidade de Bateria: 1400 mAh (com carregamento rápido via USB-C).\n• Visor / Indicador: Possui visor colorido ou tela indicadora de nível de bateria."
-    ],
-    "ficha": {},
-    "sabores": [
-      "BATERIA LIFE POD 1400mha"
-    ]
-  },
-  {
     "modelo": "LIFE POD 10K",
     "slug": "life-pod-10k",
     "foto": "assets/produtos/life-pod-10k.png",
