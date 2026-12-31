@@ -70,7 +70,6 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "Icy Mint ( Menta + Hortelã)",
       "Grape ice (Uva Gelada)"
     ]
   },
@@ -169,7 +168,6 @@ window.VAPOREX_CATALOGO = [
       "Recarga": null
     },
     "sabores": [
-      "Abacaxi e Manga",
       "Banana e Agua de coco",
       "Pessêgo e Manga",
       "Morango e Banana"
