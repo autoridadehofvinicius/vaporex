@@ -290,7 +290,9 @@ window.VAPOREX_CATALOGO = [
       "Banoffe",
       "Miami Mint",
       "Chiclete de menta",
-      "Halls de Amora"
+      "Halls de Amora",
+      "Polar Ice",
+      "Chiclete de Banana"
     ]
   },
   {
