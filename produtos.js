@@ -49,7 +49,8 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "Melancia gelada"
+      "Melancia gelada",
+      "Morango e Kiwi"
     ]
   },
   {
@@ -132,7 +133,11 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "MENTHOL",
-      "ICY MINT"
+      "ICY MINT",
+      "MORANGO E BANANA",
+      "UVA GELADA",
+      "PESSEGO E MANGA",
+      "MELANCIA E PITAYA"
     ]
   },
   {
