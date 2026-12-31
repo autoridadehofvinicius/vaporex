@@ -172,7 +172,8 @@ window.VAPOREX_CATALOGO = [
     "sabores": [
       "Banana e Agua de coco",
       "Pessêgo e Manga",
-      "Morango e Banana"
+      "Morango e Banana",
+      "Abacaxi e Kiwi e Pitaya"
     ]
   },
   {
@@ -251,7 +252,13 @@ window.VAPOREX_CATALOGO = [
       "GRAPE ICE",
       "PESSÊGO E UVA",
       "MELANCIA E KIWI",
-      "MORANGO E KIWI"
+      "MORANGO E KIWI",
+      "MELANCIA MIX",
+      "MORANGO E BANANA",
+      "HORTELÃ E MENTA",
+      "ABACAXI E MANGA",
+      "KIWI E AÇAI",
+      "ABACAXI GELADO"
     ]
   },
   {
@@ -305,11 +312,9 @@ window.VAPOREX_CATALOGO = [
       "MANGA E MELÃO",
       "CHICLETE DE MELÃO",
       "CHICLETE DE MANGA",
-      "MANGA GELADA",
       "MORANGO E KIWI",
-      "CHICLETE DE BLUEBERRY",
-      "MAÇA VERDE",
-      "CHICLETE DE UVA"
+      "CHICLETE DE UVA",
+      "CHICLETE DE CEREJA"
     ]
   },
   {
