@@ -49,10 +49,8 @@ window.VAPOREX_CATALOGO = [
     ],
     "ficha": {},
     "sabores": [
-      "Uva gelada",
       "Morango gelado",
-      "Melancia gelada",
-      "Maça Verde"
+      "Melancia gelada"
     ]
   },
   {
