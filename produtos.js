@@ -310,8 +310,6 @@ window.VAPOREX_CATALOGO = [
     "descricao": [],
     "ficha": {},
     "sabores": [
-      "CHICLETE DE MARACUJÁ",
-      "MANGA E MELÃO",
       "CHICLETE DE MELÃO",
       "CHICLETE DE MANGA",
       "MORANGO E KIWI",
@@ -335,8 +333,7 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "CHICLETE DE MELANCIA",
-      "CHICLETE DE MORANGO",
-      "MANGA E MELÃO"
+      "CHICLETE DE MORANGO"
     ]
   },
   {
