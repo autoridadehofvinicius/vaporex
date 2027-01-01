@@ -193,7 +193,6 @@ window.VAPOREX_CATALOGO = [
     "ficha": {},
     "sabores": [
       "Melancia Gelada",
-      "Morango e Kiwi Gelado",
       "Morango e Melancia Gelada",
       "Morango Gelado"
     ]
@@ -421,7 +420,6 @@ window.VAPOREX_CATALOGO = [
       "PASSION GUAVA(LINHA FROST)",
       "GRAPE BERRY(LINHA FROST)",
       "BLUE LEMON(LINHA FROST)",
-      "MELON BUBBLEGUM(LINHA BUBBA)",
       "DOUBLE KIWI(LINHA JUST JUICE)",
       "ORIGINAL BUBBLEGUM(LINHA BUBBA)"
     ]
